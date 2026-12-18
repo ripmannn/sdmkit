@@ -1,0 +1,7 @@
+{
+  "/compress-image/page": "app/compress-image/page.js",
+  "/merge-pdf/page": "app/merge-pdf/page.js",
+  "/split-pdf/page": "app/split-pdf/page.js",
+  "/edit-pdf/page": "app/edit-pdf/page.js",
+  "/compress-pdf/page": "app/compress-pdf/page.js"
+}
