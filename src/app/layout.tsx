@@ -19,7 +19,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "SDMKit | Olah Gambar & PDF Langsung di Browser",
+    default: "SDMKit | Semua Kebutuhan PDF dalam Satu Browser",
     template: "%s | SDMKit",
   },
   description:
