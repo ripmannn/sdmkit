@@ -298,6 +298,7 @@ export default function CompressImagePage() {
             }
             subtitle="Format JPG, JPEG, PNG, dan WebP. Bisa pilih banyak file sekaligus."
             buttonLabel={items.length > 0 ? "Tambah Foto" : "Pilih Foto"}
+            limitNote="Batasan: format JPG/PNG/WebP · Disarankan maks. 50 MB per foto (tanpa batas jumlah file, mengikuti RAM browser)."
             onFilesSelected={addFiles}
             warningMessage={warningMessage}
             errorMessage={errorMessage}

@@ -1,0 +1,10 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/page": "/",
+  "/compress-image/page": "/compress-image",
+  "/compress-pdf/page": "/compress-pdf",
+  "/image-to-pdf/page": "/image-to-pdf",
+  "/merge-pdf/page": "/merge-pdf",
+  "/split-pdf/page": "/split-pdf",
+  "/edit-pdf/page": "/edit-pdf"
+}

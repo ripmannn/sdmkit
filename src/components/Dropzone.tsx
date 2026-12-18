@@ -13,6 +13,7 @@ interface DropzoneProps {
   buttonLabel: string;
   onFilesSelected: (files: File[]) => void;
   compact?: boolean;
+  limitNote?: string;
   warningMessage?: string | null;
   errorMessage?: string | null;
 }
@@ -26,6 +27,7 @@ export function Dropzone({
   buttonLabel,
   onFilesSelected,
   compact = false,
+  limitNote = "Disarankan maks. 50 MB per file · Diproses 100% lokal di browser.",
   warningMessage,
   errorMessage,
 }: DropzoneProps) {
@@ -190,6 +192,20 @@ export function Dropzone({
             )}
           </button>
         </div>
+
+        {limitNote && !compact && (
+          <div
+            className="mt-4 rounded-xl border px-3.5 py-2.5 flex items-start gap-2.5 text-left text-xs sm:text-sm font-medium"
+            style={{
+              backgroundColor: "var(--brand-accent-soft)",
+              borderColor: "var(--brand-accent)",
+              color: "var(--brand-accent-ink)",
+            }}
+          >
+            <AlertIcon className="w-4 h-4 shrink-0 mt-0.5" />
+            <span>{limitNote}</span>
+          </div>
+        )}
       </div>
 
       {warningMessage && (

@@ -248,6 +248,7 @@ export default function MergePdfPage() {
             }
             subtitle="Pilih minimal 2 file PDF untuk digabungkan."
             buttonLabel={entries.length > 0 ? "Tambah PDF" : "Pilih PDF"}
+            limitNote="Batasan: minimal 2 file PDF · Disarankan maks. 50 MB per file (PDF tidak terkunci kata sandi)."
             onFilesSelected={addPdfFiles}
             warningMessage={warningMessage}
             errorMessage={errorMessage}

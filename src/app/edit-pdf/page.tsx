@@ -1015,6 +1015,7 @@ export default function EditPdfPage() {
         }
         subtitle="Teks PDF berbasis digital dideteksi otomatis agar bisa langsung diklik dan diubah."
         buttonLabel={file ? "Ganti PDF" : "Pilih PDF"}
+        limitNote="Batasan: 1 file PDF per sesi · Disarankan maks. 50 MB per file (PDF tidak terkunci kata sandi)."
         onFilesSelected={loadPdf}
         warningMessage={
           file && hasOversizedFile([file])

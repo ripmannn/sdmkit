@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/compress-pdf/layout,_N_T_/compress-pdf/page,_N_T_/compress-pdf"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/002964c66663573ca98bcb4cc4236bcc34aaea2d817f59d8f79861a33fd53346/$/compress-pdf",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/compress-pdf/page"
+    },
+    "isFallback": false
+  }
+}

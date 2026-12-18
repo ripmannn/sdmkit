@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/split-pdf/layout,_N_T_/split-pdf/page,_N_T_/split-pdf"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/bbeb43306f76388b335fb84b9ac810240e84dca0db7ac5eebeb5f8dbc5e2e364/$/split-pdf",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/split-pdf/page"
+    },
+    "isFallback": false
+  }
+}

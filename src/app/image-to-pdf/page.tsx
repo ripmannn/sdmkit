@@ -332,6 +332,7 @@ export default function ImageToPdfPage() {
             }
             subtitle="Format JPG, JPEG, PNG, dan WebP. Urutan halaman bisa digeser sebelum dikonversi."
             buttonLabel={entries.length > 0 ? "Tambah Gambar" : "Pilih Gambar"}
+            limitNote="Batasan: format JPG/PNG/WebP · Disarankan maks. 50 MB per gambar (mengikuti RAM browser)."
             onFilesSelected={addImages}
             warningMessage={warningMessage}
             errorMessage={errorMessage}

@@ -113,9 +113,11 @@ export default function HomePage() {
             accept="image/jpeg,image/png,image/webp,application/pdf,.pdf"
             multiple
             disabled={navigating}
+            compact={stagedAll.length > 0}
             title="Tarik gambar atau PDF ke sini untuk langsung mulai"
             subtitle="Mendukung JPG, PNG, WebP (kompres atau ubah ke PDF) dan file PDF."
             buttonLabel="Pilih File dari Perangkat"
+            limitNote="Batasan: disarankan maks. 50 MB per file · Tanpa batas kuota, kecepatan mengikuti RAM perangkat."
             onFilesSelected={handleSmartDrop}
             errorMessage={dropError}
             warningMessage={

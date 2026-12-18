@@ -110,9 +110,8 @@ test("computeImagePdfLayout centers images without distortion on A4, F4, and fit
   assert.equal(fit.drawHeight, 600);
 });
 
-test("all light and dark mode text/surface pairs meet WCAG AA >= 4.5:1", () => {
+test("all light mode text/surface pairs meet WCAG AA >= 4.5:1", () => {
   const pairs = [
-    // Light mode
     ["light body on paper", "#0f172a", "#ffffff"],
     ["light muted on canvas", "#475569", "#f8fafc"],
     ["light primary CTA", "#ffffff", "#1b6f9c"],
@@ -122,16 +121,6 @@ test("all light and dark mode text/surface pairs meet WCAG AA >= 4.5:1", () => {
     ["light secondary soft badge", "#2d5e13", "#edf7e6"],
     ["light accent soft badge", "#8c4408", "#fdf3e7"],
     ["light danger alert", "#991b1b", "#fef2f2"],
-    // Dark mode
-    ["dark body on paper", "#f8fafc", "#111827"],
-    ["dark muted on canvas", "#cbd5e1", "#0b1120"],
-    ["dark primary CTA", "#0b1120", "#2d95c9"],
-    ["dark secondary CTA", "#0b1120", "#75b547"],
-    ["dark accent CTA", "#0b1120", "#e18939"],
-    ["dark primary soft badge", "#7dd3fc", "#0c2838"],
-    ["dark secondary soft badge", "#a3e675", "#14290b"],
-    ["dark accent soft badge", "#fdba74", "#2c1808"],
-    ["dark danger alert", "#fca5a5", "#2b1215"],
   ];
 
   for (const [label, fg, bg] of pairs) {

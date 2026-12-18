@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/compress-image/layout,_N_T_/compress-image/page,_N_T_/compress-image"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/7e2b8e4f6401fd515571dbe580adcfc85bfec5f1aeb0ca139a57b482e6770825/$/compress-image",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/compress-image/page"
+    },
+    "isFallback": false
+  }
+}
